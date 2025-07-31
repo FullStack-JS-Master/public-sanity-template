@@ -7140,6 +7140,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@zag-js/core@npm:1.21.1":
+  version: 1.21.1
+  resolution: "@zag-js/core@npm:1.21.1"
+  dependencies:
+    "@zag-js/dom-query": "npm:1.21.1"
+    "@zag-js/utils": "npm:1.21.1"
+  checksum: 10c0/916939d4d28cb01cedeb7928e7e14b3a18f3540cd90bf7386f3f578d54916c8f8b1f950ae0d42886480e954fa7dc8ebcd9e0450a2e2906180213b2793d9ad069
+  languageName: node
+  linkType: hard
+
 "@zag-js/dismissable@npm:1.10.0":
   version: 1.10.0
   resolution: "@zag-js/dismissable@npm:1.10.0"
@@ -7157,6 +7167,15 @@ __metadata:
   dependencies:
     "@zag-js/types": "npm:1.10.0"
   checksum: 10c0/d5b6b98d05612a66141b2d938e7e5a068d3e297fb78cad2dfd6d3496c532ba4f852fb6eac55a5c62f969b37aec034402b04b0ac935d31ca5705a3359f393a468
+  languageName: node
+  linkType: hard
+
+"@zag-js/dom-query@npm:1.21.1":
+  version: 1.21.1
+  resolution: "@zag-js/dom-query@npm:1.21.1"
+  dependencies:
+    "@zag-js/types": "npm:1.21.1"
+  checksum: 10c0/663994a0d54e8de27d60c970476c90e1a8136a3dd85dcd1ede5308ea009884fb5906074e4980aedd19c40bbf387f0fa3b30758ef49546304de5f6bccbada158b
   languageName: node
   linkType: hard
 
@@ -7194,18 +7213,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@zag-js/react@npm:^1.10.0":
-  version: 1.10.0
-  resolution: "@zag-js/react@npm:1.10.0"
+"@zag-js/react@npm:^1.21.1":
+  version: 1.21.1
+  resolution: "@zag-js/react@npm:1.21.1"
   dependencies:
-    "@zag-js/core": "npm:1.10.0"
-    "@zag-js/store": "npm:1.10.0"
-    "@zag-js/types": "npm:1.10.0"
-    "@zag-js/utils": "npm:1.10.0"
+    "@zag-js/core": "npm:1.21.1"
+    "@zag-js/store": "npm:1.21.1"
+    "@zag-js/types": "npm:1.21.1"
+    "@zag-js/utils": "npm:1.21.1"
   peerDependencies:
     react: ">=18.0.0"
     react-dom: ">=18.0.0"
-  checksum: 10c0/72e2830530f37b490c185c88885275d53b62472c326e6bb719af992f6fc6d26291eb3c8a9d01bbd4e87b529885b16ad3f6c2861af0956c4fe5f14b08b9b08c09
+  checksum: 10c0/4853015d08a13aaeff331d20db23ccb31cf0e3c12ef60783ed5cc6eb4ce7a6d0df58f6cb071604f7e38489a963a5a61b1949aa6b39a49701039043a3655e1bc9
   languageName: node
   linkType: hard
 
@@ -7225,12 +7244,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@zag-js/store@npm:1.10.0":
-  version: 1.10.0
-  resolution: "@zag-js/store@npm:1.10.0"
+"@zag-js/store@npm:1.21.1":
+  version: 1.21.1
+  resolution: "@zag-js/store@npm:1.21.1"
   dependencies:
     proxy-compare: "npm:3.0.1"
-  checksum: 10c0/175983e2528f84636f08bc8a0e5cfab51309e696a51a7959e39fe388dcf1595cdfeb7d11a9bead6ea3aeb0874e5eff6416f95140fb37a0cca8ce2992d0d249bf
+  checksum: 10c0/8f3733877b61d78c4a9b897383f41f905f21ab32c13f17caf2129dac25534a307d5a3af3fba694f5eef97811a7e7097fbc38071fbc1259fef4103e4b5086826e
   languageName: node
   linkType: hard
 
@@ -7243,10 +7262,26 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@zag-js/types@npm:1.21.1":
+  version: 1.21.1
+  resolution: "@zag-js/types@npm:1.21.1"
+  dependencies:
+    csstype: "npm:3.1.3"
+  checksum: 10c0/8d36505d19260b3f953391f48c1293a8edb2fcf96b86f07efcf67c3e771a99a11ae92008554a7b924bd8e5bf69e004114b886538ce5378cdbfed31962ba556e4
+  languageName: node
+  linkType: hard
+
 "@zag-js/utils@npm:1.10.0":
   version: 1.10.0
   resolution: "@zag-js/utils@npm:1.10.0"
   checksum: 10c0/39e517e23cc98559e43bbbf47b2a7e475413a53d21c68b989686d21d264fbd982f2ebdd537826ab04b53c9b96a51301124d2163a06187d082a431a7405b0c584
+  languageName: node
+  linkType: hard
+
+"@zag-js/utils@npm:1.21.1":
+  version: 1.21.1
+  resolution: "@zag-js/utils@npm:1.21.1"
+  checksum: 10c0/15d523de5a79b2335c13e46dfa2826677423a02f1c1e8b9914d426226fc589c3e95fcc00b4b23dbc840a7e28e5c22fb223931b3b6a143aa32a9b4b5d2512748d
   languageName: node
   linkType: hard
 
@@ -19413,7 +19448,7 @@ __metadata:
     "@types/react-dom": "npm:^19.1.2"
     "@typescript/analyze-trace": "npm:^0.10.1"
     "@zag-js/pagination": "npm:^1.10.0"
-    "@zag-js/react": "npm:^1.10.0"
+    "@zag-js/react": "npm:^1.21.1"
     "@zag-js/select": "npm:^1.10.0"
     cssnano: "npm:^7.0.6"
     embla-carousel-react: "npm:^8.6.0"
