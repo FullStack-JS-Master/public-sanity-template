@@ -7121,6 +7121,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@zag-js/anatomy@npm:1.21.1":
+  version: 1.21.1
+  resolution: "@zag-js/anatomy@npm:1.21.1"
+  checksum: 10c0/7f3ec55a530e046d9b78e8cfa62960d5c0fc56e7dcfdd5c752f20991ab9857886f1fdc322c467455ae94a2f9a48c3c75968728e3b28c413dea106eb8788ed0e3
+  languageName: node
+  linkType: hard
+
 "@zag-js/collection@npm:1.10.0":
   version: 1.10.0
   resolution: "@zag-js/collection@npm:1.10.0"
@@ -7137,6 +7144,16 @@ __metadata:
     "@zag-js/dom-query": "npm:1.10.0"
     "@zag-js/utils": "npm:1.10.0"
   checksum: 10c0/30a86dcd583c1c7a1d901523b65b5765e13e5893e59d38713da0c1d7b3eb9953bd8a7ebf87deddd06daeecf6794ee58368fefb3934c370b2718c82b9449ce34e
+  languageName: node
+  linkType: hard
+
+"@zag-js/core@npm:1.21.1":
+  version: 1.21.1
+  resolution: "@zag-js/core@npm:1.21.1"
+  dependencies:
+    "@zag-js/dom-query": "npm:1.21.1"
+    "@zag-js/utils": "npm:1.21.1"
+  checksum: 10c0/916939d4d28cb01cedeb7928e7e14b3a18f3540cd90bf7386f3f578d54916c8f8b1f950ae0d42886480e954fa7dc8ebcd9e0450a2e2906180213b2793d9ad069
   languageName: node
   linkType: hard
 
@@ -7160,6 +7177,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@zag-js/dom-query@npm:1.21.1":
+  version: 1.21.1
+  resolution: "@zag-js/dom-query@npm:1.21.1"
+  dependencies:
+    "@zag-js/types": "npm:1.21.1"
+  checksum: 10c0/663994a0d54e8de27d60c970476c90e1a8136a3dd85dcd1ede5308ea009884fb5906074e4980aedd19c40bbf387f0fa3b30758ef49546304de5f6bccbada158b
+  languageName: node
+  linkType: hard
+
 "@zag-js/interact-outside@npm:1.10.0":
   version: 1.10.0
   resolution: "@zag-js/interact-outside@npm:1.10.0"
@@ -7170,16 +7196,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@zag-js/pagination@npm:^1.10.0":
-  version: 1.10.0
-  resolution: "@zag-js/pagination@npm:1.10.0"
+"@zag-js/pagination@npm:^1.21.1":
+  version: 1.21.1
+  resolution: "@zag-js/pagination@npm:1.21.1"
   dependencies:
-    "@zag-js/anatomy": "npm:1.10.0"
-    "@zag-js/core": "npm:1.10.0"
-    "@zag-js/dom-query": "npm:1.10.0"
-    "@zag-js/types": "npm:1.10.0"
-    "@zag-js/utils": "npm:1.10.0"
-  checksum: 10c0/462103f5f40b5cffac41646f63e7a0f13f2ce99b6842d9d8ebf184047cdbc51e4d4a69925294ff542784656ea01e002638547eaa146d3f81adcee5b1d5ade20a
+    "@zag-js/anatomy": "npm:1.21.1"
+    "@zag-js/core": "npm:1.21.1"
+    "@zag-js/dom-query": "npm:1.21.1"
+    "@zag-js/types": "npm:1.21.1"
+    "@zag-js/utils": "npm:1.21.1"
+  checksum: 10c0/02a4852ed9bd644753edaf5c98a5be1393d358dbfddcf784a374c5544bcd5ea1c0fa92ff4c8a3ee8240547f11452052454d608ac0b4fc25c9d40027a470f49f8
   languageName: node
   linkType: hard
 
@@ -7243,10 +7269,26 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@zag-js/types@npm:1.21.1":
+  version: 1.21.1
+  resolution: "@zag-js/types@npm:1.21.1"
+  dependencies:
+    csstype: "npm:3.1.3"
+  checksum: 10c0/8d36505d19260b3f953391f48c1293a8edb2fcf96b86f07efcf67c3e771a99a11ae92008554a7b924bd8e5bf69e004114b886538ce5378cdbfed31962ba556e4
+  languageName: node
+  linkType: hard
+
 "@zag-js/utils@npm:1.10.0":
   version: 1.10.0
   resolution: "@zag-js/utils@npm:1.10.0"
   checksum: 10c0/39e517e23cc98559e43bbbf47b2a7e475413a53d21c68b989686d21d264fbd982f2ebdd537826ab04b53c9b96a51301124d2163a06187d082a431a7405b0c584
+  languageName: node
+  linkType: hard
+
+"@zag-js/utils@npm:1.21.1":
+  version: 1.21.1
+  resolution: "@zag-js/utils@npm:1.21.1"
+  checksum: 10c0/15d523de5a79b2335c13e46dfa2826677423a02f1c1e8b9914d426226fc589c3e95fcc00b4b23dbc840a7e28e5c22fb223931b3b6a143aa32a9b4b5d2512748d
   languageName: node
   linkType: hard
 
@@ -19412,7 +19454,7 @@ __metadata:
     "@types/react": "npm:^19.1.2"
     "@types/react-dom": "npm:^19.1.2"
     "@typescript/analyze-trace": "npm:^0.10.1"
-    "@zag-js/pagination": "npm:^1.10.0"
+    "@zag-js/pagination": "npm:^1.21.1"
     "@zag-js/react": "npm:^1.10.0"
     "@zag-js/select": "npm:^1.10.0"
     cssnano: "npm:^7.0.6"

@@ -34,7 +34,7 @@
     "@sanity/asset-utils": "^2.2.1",
     "@sanity/image-url": "^1.1.0",
     "@typescript/analyze-trace": "^0.10.1",
-    "@zag-js/pagination": "^1.10.0",
+    "@zag-js/pagination": "^1.21.1",
     "@zag-js/react": "^1.10.0",
     "@zag-js/select": "^1.10.0",
     "embla-carousel-react": "^8.6.0",
